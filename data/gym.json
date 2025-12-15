@@ -1,0 +1,43 @@
+{
+    "classes": [
+      {
+        "name": "Yoga",
+        "schedule": "Mon, Wed, Fri |  7:00 - 8:00 PM",
+        "difficulty": "Beginner",
+        "trainer": "Jess",
+        "description": "Relaxing and stretching yoga class for all levels of experience."
+      },
+      {
+        "name": "HIIT",
+        "schedule": "Tue, Thu | 5:00 - 6:00 PM",
+        "difficulty": "Intermediate",
+        "trainer": "Will",
+        "description": "High-intensity interval training to burn calories fast."
+      }
+    ],
+    "trainers": [
+      {
+        "name": "Jess",
+        "specialty": "Yoga",
+        "bio": "Certified yoga instructor with 5 years of experience."
+      },
+      {
+        "name": "Will",
+        "specialty": "HIIT",
+        "bio": "Fitness coach specialising in high-intensity interval training."
+      }
+    ],
+    "memberships": [
+      {
+        "type": "Monthly",
+        "price": "£35",
+        "description": "Unlimited access to all classes and gym equipment."
+      },
+      {
+        "type": "Day Pass",
+        "price": "£10",
+        "description": "Access to the gym and classes for one day."
+      }
+    ]
+  }
+  
